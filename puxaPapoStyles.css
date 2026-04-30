@@ -1,0 +1,187 @@
+@import url("https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+html {
+  font-size: 10px;
+  font-family: "Poppins", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h3 {
+  font-weight: 400;
+}
+
+body {
+  padding: 0 5rem;
+  padding-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+}
+
+nav .logo {
+  height: 16rem;
+  margin: 0 auto;
+}
+
+.head-container {
+  h1 {
+    font-size: 8rem;
+    color: #dc9454;
+    width: 100%;
+    font-weight: 800;
+  }
+
+  p {
+    width: calc(80vw - 10rem);
+    font-size: 1.8rem;
+    text-align: justify;
+    font-family: "Libre Caslon Text", serif;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+}
+
+.cards-container {
+  display: flex;
+  padding: 0 15rem;
+  justify-content: center;
+  align-items: center;
+  width: calc(100vw - 10rem);
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 1;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.card-container {
+  perspective: 1000px;
+  cursor: pointer;
+  width: calc(40vw - 10rem);
+}
+
+.card {
+  position: relative;
+  height: 30rem;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+  font-size: 1.8rem;
+}
+
+.front-side {
+  width: 100%;
+  height: 100%;
+  background-image: url("Elza_Logo_Silhouette.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 30%;
+}
+
+.card .front,
+.card .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.front {
+  background-color: #48618a;
+  color: white;
+
+  h3 {
+    text-align: center;
+  }
+
+  transform: rotateY(0deg);
+}
+
+.back {
+  background-color: #dc9454;
+  color: white;
+
+  h3 {
+    text-align: center;
+    transform: rotateY(0deg);
+    padding: 1rem;
+    font-size: 1.2rem;
+  }
+
+  transform: rotateY(180deg);
+}
+
+/*.card-container:hover .card {
+  transform: rotateY(180deg);
+}*/
+
+.flip {
+  transform: rotateY(180deg);
+}
+
+@media (max-width: 767px) {
+  nav .logo {
+    height: 15rem;
+    margin: 0 auto;
+  }
+
+  .head-container {
+    h1 {
+      font-size: 3rem;
+      color: #dc9454;
+      width: 100%;
+      font-weight: 800;
+      padding-bottom: 1rem;
+    }
+
+    p {
+      width: 100%;
+      font-size: 1.8rem;
+      text-align: left;
+      font-family: "Libre Caslon Text", serif;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+  }
+
+  .cards-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .card-container {
+    perspective: 1000px;
+    cursor: pointer;
+    width: 40vw;
+    flex-grow: 1;
+  }
+
+  .card {
+    position: relative;
+    width: 100%;
+    height: 18rem;
+  }
+
+  h3 {
+    font-weight: 400;
+  }
+}
+
+@media (max-width: 1023px) {
+  h3 {
+    font-weight: 400;
+  }
+}
